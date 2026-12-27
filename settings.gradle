@@ -1,2 +1,2 @@
-﻿rootProject.name = "SolarMonitor"
+rootProject.name = "SolarMonitor"
 include ':app'
