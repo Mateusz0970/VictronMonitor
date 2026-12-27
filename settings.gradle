@@ -1,0 +1,2 @@
+rootProject.name = "SolarMonitor"
+include ':app'
